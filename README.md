@@ -8,20 +8,18 @@ Currently, I'm building and documenting my Proxmox homelab.
 
 ## What I Use
 
-[![Languages](https://skillicons.dev/icons?i=python,bash,c,cpp,java,cs,js)](https://skillicons.dev)
-
-[![Technologies](https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,github,ansible,nginx)](https://skillicons.dev)
-
-[![Additional Technologies](https://skillicons.dev/icons?i=grafana,prometheus,arduino,unity)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=python,bash,c,cpp,java,cs,js" alt="Programming languages">
+  <br>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,github,ansible,nginx" alt="Technologies">
+  <br>
+  <img src="https://skillicons.dev/icons?i=grafana,prometheus,arduino,unity" alt="Additional technologies">
+</p>
 
 ## Where to Find Me
 
-<a href="https://www.linkedin.com/in/param-pathak-8b42732aa">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn">
-</a>
-<a href="mailto:paramppathak@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email">
-</a>
+<p><a href="https://www.linkedin.com/in/param-pathak-8b42732aa"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn"></a>&nbsp;<a href="mailto:paramppathak@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Email"></a></p>
 
 ## A Bit About Me
 
