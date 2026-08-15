@@ -9,12 +9,11 @@ Currently, I'm building and documenting my Proxmox homelab.
 ## What I Use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash,c,cpp,java,cs,js" alt="Programming languages">
+  <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=python,bash,c,cpp,java,cs,js" height="48" alt="Programming languages"></a>&nbsp;<a href="https://skillicons.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL"></a>
   <br>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="48" height="48" alt="SQL">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,github,ansible,nginx" alt="Technologies">
+  <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,linux,git,github,ansible" height="48" alt="Development technologies"></a>
   <br>
-  <img src="https://skillicons.dev/icons?i=grafana,prometheus,arduino,unity" alt="Additional technologies">
+  <a href="https://skillicons.dev/"><img src="https://skillicons.dev/icons?i=nginx,grafana,prometheus,arduino,unity" height="48" alt="Infrastructure and additional technologies"></a>
 </p>
 
 ## Where to Find Me
