@@ -2,7 +2,7 @@
 
 I'm Param, a Computer Science undergraduate at the University of Texas at Arlington graduating in May 2027 and located in the DFW area.
 
-I'm interested in backend development, data engineering, infrastructure, and systems programming. Previously, I worked as a Systems Engineering Intern at Mouser Electronics, developing ETL pipelines, database reporting systems, Docker services, and Grafana dashboards.
+I'm interested in Full Stack development, data engineering, infrastructure, and systems programming. Previously, I worked as a Systems Engineering Intern at Mouser Electronics, developing ETL pipelines, database reporting systems, Docker services, and Grafana dashboards.
 
 Currently, I'm building and documenting my Proxmox homelab.
 
